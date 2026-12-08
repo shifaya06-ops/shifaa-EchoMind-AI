@@ -1,0 +1,6 @@
+{
+  "name": "EchoMind AI",
+  "description": "Self-learning conversational intelligence platform with four-tier memory, contradiction detection, task automation, multilingual Tamil/English support, and knowledge graph visualization.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
